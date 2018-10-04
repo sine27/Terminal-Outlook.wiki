@@ -1,3 +1,4 @@
+```
 {
   // Basic
   "editor.tabSize": 2,
@@ -37,3 +38,4 @@
   "editor.formatOnType": false,
   "files.autoSave": "onFocusChange"
 }
+```
